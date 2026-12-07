@@ -1,0 +1,70 @@
+/* Overall Page Styling */
+body {
+background-color: #f0f4f8;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+color: #333333;
+}
+
+/* Header Styling */
+header {
+background-color: #17365d;
+color: white;
+text-align: center;
+padding: 40px;
+}
+
+header h1 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+
+header p {
+font-size: 18px;
+}
+
+/* Section Styling */
+section {
+background-color: white;
+margin: 25px auto;
+padding: 25px;
+width: 80%;
+border-radius: 10px;
+}
+
+/* Heading Styling */
+h2 {
+color: #17365d;
+}
+
+/* List Styling */
+li {
+margin: 10px 0;
+}
+
+/* Link Styling */
+a {
+color: #0077cc;
+text-decoration: none;
+font-weight: bold;
+}
+
+a:hover {
+text-decoration: underline;
+}
+
+/* Image Styling */
+img {
+border-radius: 8px;
+max-width: 100%;
+}
+
+/* Footer Styling */
+footer {
+background-color: #17365d;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}
